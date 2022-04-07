@@ -12,14 +12,18 @@ Added Inheritance to PhotoPost
 
 
 Added Polymorphic Display Methods
+
 ![Added Polymorphic Display Methods](https://user-images.githubusercontent.com/72076192/162172504-e219ba1a-45a4-4da2-a55b-e453ed4466cd.PNG)
 
 
 Refactored NewsFeed
+
 ![Refactored NewsFeed](https://user-images.githubusercontent.com/72076192/162170167-8ef6173b-a0fe-4969-bf22-922a5297c089.PNG)
 
 
+
 Added a Base Class and Used Inheritance
+
 ![Added a base class and used Inheritance](https://user-images.githubusercontent.com/72076192/162172072-e608100a-ace4-4478-ac44-52f13e673a1e.PNG)
 
 
