@@ -2,8 +2,10 @@ Welcome to the CO453-Applications-Programming-ASWijeratne wiki!
 
 
 4. App04: Social Network 
+
 UML Class Diagram
-(https://user-images.githubusercontent.com/72076192/162166874-670f0f74-1c6a-437d-bdb4-93417c02078b.PNG)
+![UML Class Diagram App04](https://user-images.githubusercontent.com/72076192/162174336-d5f92d9d-d75d-4d74-93c7-a5b048e1593a.PNG)
+
 
 Testing
 Added Inheritance to PhotoPost
