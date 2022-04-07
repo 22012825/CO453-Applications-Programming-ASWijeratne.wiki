@@ -6,7 +6,6 @@ UML Class Diagram
 (https://user-images.githubusercontent.com/72076192/162166874-670f0f74-1c6a-437d-bdb4-93417c02078b.PNG)
 
 Testing
-***
 Added Inheritance to PhotoPost
 (https://user-images.githubusercontent.com/72076192/162168756-f1beafa9-da67-40fe-93f4-e8de7eb52908.PNG)
 
@@ -29,7 +28,6 @@ Modified the Program Class and added a User Interface
 
 
 Evaluation 
-***
 Improvement - Need to add a comment function
 Improvement - Need to add a 'GetNumberofPosts' function
 Improvement - Need to add a Open and Save File option
