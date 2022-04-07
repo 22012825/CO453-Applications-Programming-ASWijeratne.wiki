@@ -7,27 +7,28 @@ UML Class Diagram
 
 Testing
 Added Inheritance to PhotoPost
-(https://user-images.githubusercontent.com/72076192/162168756-f1beafa9-da67-40fe-93f4-e8de7eb52908.PNG)
+
 
 
 Added Polymorphic Display Methods
-(https://user-images.githubusercontent.com/72076192/162172504-e219ba1a-45a4-4da2-a55b-e453ed4466cd.PNG)
+
 
 
 Refactored NewsFeed
-[Refactored NewsFeed](https://user-images.githubusercontent.com/72076192/162170167-8ef6173b-a0fe-4969-bf22-922a5297c089.PNG)
+
 
 
 Added a base class and used Inheritance
-(https://user-images.githubusercontent.com/72076192/162172072-e608100a-ace4-4478-ac44-52f13e673a1e.PNG)
+
 
 
 Modified the Program Class and added a User Interface
-(https://user-images.githubusercontent.com/72076192/162171823-f45c89aa-6296-4d14-a9e7-8e270d427a51.PNG)
+
 
 
 
 Evaluation 
+
 Improvement - Need to add a comment function
 Improvement - Need to add a 'GetNumberofPosts' function
 Improvement - Need to add a Open and Save File option
